@@ -1,0 +1,200 @@
+.api-card {
+    background: rgba(255, 252, 249, 0.92);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    border: 1px solid rgba(160, 82, 45, 0.12);
+    overflow: hidden;
+    transition: var(--transition);
+    backdrop-filter: blur(10px);
+}
+
+.api-card:hover {
+    box-shadow: var(--shadow-lg);
+    transform: translateY(-2px);
+}
+
+/* Card Header */
+.card-header {
+    padding: 18px 24px 14px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-bottom: 1px solid rgba(160, 82, 45, 0.1);
+}
+
+.add-cart-header {
+    background: linear-gradient(135deg, #fff5ec, #fde8d5);
+}
+
+.get-cart-header {
+    background: linear-gradient(135deg, #ecf5ff, #d5e8fd);
+}
+
+.products-header {
+    background: linear-gradient(135deg, #f0faf0, #d5f0da);
+}
+
+.card-header h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.1rem;
+    color: var(--mocha);
+    flex: 1;
+}
+
+.endpoint {
+    font-size: 0.72rem;
+    background: rgba(78, 32, 0, 0.08);
+    color: var(--caramel);
+    padding: 3px 8px;
+    border-radius: 6px;
+    font-family: 'Courier New', monospace;
+    white-space: nowrap;
+}
+
+/* Method Badge */
+.method-badge {
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    padding: 4px 8px;
+    border-radius: 6px;
+    text-transform: uppercase;
+}
+
+.method-badge.post {
+    background: #fff0e0;
+    color: #b05010;
+    border: 1px solid #f0c080;
+}
+
+.method-badge.get {
+    background: #e0f0ff;
+    color: #1060b0;
+    border: 1px solid #80c0f0;
+}
+
+/* Card Body */
+.card-body {
+    padding: 20px 24px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+/* Field Group */
+.field-group {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.field-group label {
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--mocha);
+    letter-spacing: 0.3px;
+    text-transform: uppercase;
+}
+
+.field-group input {
+    padding: 10px 14px;
+    border: 1.5px solid rgba(160, 82, 45, 0.25);
+    border-radius: var(--radius-sm);
+    font-family: 'Outfit', sans-serif;
+    font-size: 0.95rem;
+    background: var(--milk);
+    color: var(--espresso);
+    transition: var(--transition);
+    outline: none;
+}
+
+.field-group input:focus {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px rgba(200, 118, 61, 0.15);
+}
+
+.field-group input::placeholder {
+    color: #b09070;
+}
+
+.helper-text {
+    font-size: 0.88rem;
+    color: var(--caramel);
+    line-height: 1.5;
+}
+
+/* Buttons */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 11px 22px;
+    border: none;
+    border-radius: var(--radius-sm);
+    font-family: 'Outfit', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: var(--transition);
+    letter-spacing: 0.2px;
+    align-self: flex-start;
+}
+
+.btn:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #c8763d, #a05020);
+    color: white;
+    box-shadow: 0 4px 14px rgba(160, 80, 32, 0.3);
+}
+
+.btn-primary:hover:not(:disabled) {
+    background: linear-gradient(135deg, #b06030, #883010);
+    box-shadow: 0 6px 18px rgba(160, 80, 32, 0.4);
+    transform: translateY(-1px);
+}
+
+.btn-secondary {
+    background: linear-gradient(135deg, #3d78c8, #2050a0);
+    color: white;
+    box-shadow: 0 4px 14px rgba(32, 80, 160, 0.3);
+}
+
+.btn-secondary:hover:not(:disabled) {
+    background: linear-gradient(135deg, #3068b8, #184090);
+    box-shadow: 0 6px 18px rgba(32, 80, 160, 0.4);
+    transform: translateY(-1px);
+}
+
+.btn-tertiary {
+    background: linear-gradient(135deg, #3da87d, #208060);
+    color: white;
+    box-shadow: 0 4px 14px rgba(32, 128, 96, 0.3);
+}
+
+.btn-tertiary:hover:not(:disabled) {
+    background: linear-gradient(135deg, #309870, #188050);
+    box-shadow: 0 6px 18px rgba(32, 128, 96, 0.4);
+    transform: translateY(-1px);
+}
+
+/* Spinner */
+.spinner {
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    border: 2px solid rgba(255, 255, 255, 0.4);
+    border-top-color: white;
+    border-radius: 50%;
+    animation: spin 0.7s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}

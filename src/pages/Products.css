@@ -1,0 +1,232 @@
+.page-wrap {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: #f0e4d4;
+    background-image:
+        radial-gradient(ellipse at 20% 0%, rgba(160, 82, 45, 0.1) 0%, transparent 60%),
+        radial-gradient(ellipse at 80% 100%, rgba(78, 32, 0, 0.08) 0%, transparent 60%);
+}
+
+/* Products Main */
+.products-main {
+    flex: 1;
+    max-width: 1280px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 40px 32px 60px;
+}
+
+.products-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.products-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    color: #2c1503;
+    margin-bottom: 6px;
+}
+
+.products-heading h2 span {
+    color: #c8763d;
+}
+
+.products-heading p {
+    color: #a07050;
+    font-size: 0.95rem;
+}
+
+/* Grid */
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 24px;
+}
+
+/* Product Card */
+.product-card {
+    background: rgba(255, 252, 249, 0.95);
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(74, 35, 0, 0.1);
+    border: 1px solid rgba(160, 82, 45, 0.1);
+    transition: all 0.25s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.product-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 32px rgba(74, 35, 0, 0.16);
+}
+
+.product-img {
+    height: 160px;
+    background: linear-gradient(135deg, #f5e6d3, #eddcc4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.product-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.product-img-placeholder {
+    font-size: 3.5rem;
+    opacity: 0.5;
+}
+
+.product-info {
+    padding: 16px 18px 18px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.product-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.05rem;
+    color: #2c1503;
+}
+
+.product-desc {
+    font-size: 0.8rem;
+    color: #a08070;
+    line-height: 1.5;
+    flex: 1;
+}
+
+.product-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+.product-price {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #4e2000;
+}
+
+.add-btn {
+    padding: 7px 16px;
+    background: linear-gradient(135deg, #c8763d, #a05020);
+    color: white;
+    border: none;
+    border-radius: 20px;
+    font-family: 'Outfit', sans-serif;
+    font-size: 0.82rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    min-width: 72px;
+}
+
+.add-btn:hover:not(:disabled) {
+    background: linear-gradient(135deg, #b06030, #883010);
+    transform: scale(1.05);
+}
+
+.add-btn.added {
+    background: linear-gradient(135deg, #3da87d, #208060);
+}
+
+/* Loading */
+.products-loading {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    padding: 80px;
+    color: #a07050;
+}
+
+.brew-spinner {
+    display: inline-block;
+    width: 36px;
+    height: 36px;
+    border: 3px solid rgba(160, 82, 45, 0.2);
+    border-top-color: #c8763d;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Error / Empty */
+.products-error {
+    text-align: center;
+    padding: 60px;
+    color: #b03030;
+}
+
+.products-error button {
+    margin-top: 12px;
+    padding: 8px 20px;
+    background: #c8763d;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: 'Outfit', sans-serif;
+}
+
+.products-empty {
+    text-align: center;
+    padding: 60px;
+    color: #a07050;
+    font-size: 0.95rem;
+}
+
+/* Toast */
+.toast {
+    position: fixed;
+    bottom: 28px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #2c1503;
+    color: #f5d9b0;
+    padding: 12px 24px;
+    border-radius: 40px;
+    font-size: 0.88rem;
+    font-weight: 500;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+    z-index: 999;
+    animation: toastIn 0.3s ease;
+    white-space: nowrap;
+}
+
+@keyframes toastIn {
+    from {
+        opacity: 0;
+        transform: translateX(-50%) translateY(16px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(-50%) translateY(0);
+    }
+}
+
+@media (max-width: 600px) {
+    .products-main {
+        padding: 24px 16px 48px;
+    }
+
+    .products-grid {
+        grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+        gap: 16px;
+    }
+}

@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --espresso: #1a0a00;
+  --dark-roast: #2c1503;
+  --mocha: #4e2000;
+  --caramel: #a0522d;
+  --latte: #c9956a;
+  --cream: #f5e6d3;
+  --foam: #fdf6ee;
+  --milk: #fffcf9;
+
+  --accent: #c8763d;
+  --accent-hover: #a05a28;
+  --success: #2d7a4f;
+  --error: #b03030;
+  --warning: #c07820;
+
+  --shadow-sm: 0 2px 8px rgba(74, 35, 0, 0.08);
+  --shadow-md: 0 6px 24px rgba(74, 35, 0, 0.12);
+  --shadow-lg: 0 12px 40px rgba(74, 35, 0, 0.18);
+
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+
+  --transition: all 0.25s ease;
+}
+
+body {
+  font-family: 'Outfit', sans-serif;
+  background-color: #f0e4d4;
+  background-image:
+    radial-gradient(ellipse at 20% 10%, rgba(160, 82, 45, 0.12) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 90%, rgba(78, 32, 0, 0.1) 0%, transparent 50%);
+  min-height: 100vh;
+  color: var(--espresso);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--cream); }
+::-webkit-scrollbar-thumb { background: var(--latte); border-radius: 10px; }
